@@ -2,6 +2,8 @@
 
 AI 对话数字人助手 — 一个可以和用户对话的 AI 动画角色项目。用户输入问题，AI 返回回答后，角色以"张嘴说话"的动画形式互动，对话内容自动保存。
 
+> 🌐 在线体验：**[https://ai-talking-avatar-alpha.vercel.app](https://ai-talking-avatar-alpha.vercel.app)**
+
 ## 功能特性
 
 - 🎭 **2D 动画角色** — 纯 CSS 实现，五种状态（待机 / 聆听 / 思考 / 说话 / 异常）
